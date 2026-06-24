@@ -1,0 +1,13 @@
+{
+  "name": "mcp-gitlab-bedrock-proxy",
+  "version": "1.0.0",
+  "description": "Schema proxy for @zereight/mcp-gitlab to fix AWS Bedrock oneOf/allOf/anyOf incompatibility",
+  "main": "index.js",
+  "bin": {
+    "mcp-gitlab-bedrock-proxy": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
