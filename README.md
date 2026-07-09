@@ -16,12 +16,14 @@ This proxy sits between the MCP client and `@zereight/mcp-gitlab`. It intercepts
 
 ## Usage
 
-### Kiro / Claude Desktop config
+### Via npx (recommended)
+
+No installation required:
 
 ```json
 "gitlab": {
-  "command": "node",
-  "args": ["/path/to/mcp-gitlab-bedrock-proxy/index.js"],
+  "command": "npx",
+  "args": ["-y", "mcp-gitlab-bedrock-proxy"],
   "env": {
     "GITLAB_PERSONAL_ACCESS_TOKEN": "glpat-...",
     "GITLAB_API_URL": "https://your-gitlab-instance/api/v4"
@@ -29,12 +31,15 @@ This proxy sits between the MCP client and `@zereight/mcp-gitlab`. It intercepts
 }
 ```
 
-Or if installed globally via npm:
+### Global install
+
+```bash
+npm install -g mcp-gitlab-bedrock-proxy
+```
 
 ```json
 "gitlab": {
   "command": "mcp-gitlab-bedrock-proxy",
-  "args": [],
   "env": {
     "GITLAB_PERSONAL_ACCESS_TOKEN": "glpat-...",
     "GITLAB_API_URL": "https://your-gitlab-instance/api/v4"
